@@ -1,0 +1,2 @@
+Welcome to the SUPEASY wiki!
+SUPEASY is an online flyer system. It provides retailers and small business owners establishing an online store and creating an online flyer. The flyer is a website which could be visited by mobile phone and listed the store's information and products. In the future, they could manage their stores online. 
